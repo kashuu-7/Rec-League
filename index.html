@@ -1,0 +1,752 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rec League</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Acme&family=Audiowide&family=Bricolage+Grotesque:opsz,wght@12..96,200..800&family=Bungee&family=Changa+One:ital@0;1&family=Chivo:ital,wght@0,100..900;1,100..900&family=Geologica:wght,CRSV@100..900,0&family=IBM+Plex+Mono:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;1,100;1,200;1,300;1,400;1,500;1,600;1,700&family=League+Gothic&family=Oswald:wght@200..700&family=Pacifico&family=Passion+One:wght@400;700;900&family=Playball&family=Righteous&family=Staatliches&family=Unbounded:wght@200..900&display=swap"
+        rel="stylesheet">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Acme&family=Atkinson+Hyperlegible+Next:ital,wght@0,200..800;1,200..800&family=Audiowide&family=Bricolage+Grotesque:opsz,wght@12..96,200..800&family=Bungee&family=Changa+One:ital@0;1&family=Chivo:ital,wght@0,100..900;1,100..900&family=Geologica:wght,CRSV@100..900,0&family=IBM+Plex+Mono:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;1,100;1,200;1,300;1,400;1,500;1,600;1,700&family=League+Gothic&family=Oswald:wght@200..700&family=Pacifico&family=Passion+One:wght@400;700;900&family=Playball&family=Righteous&family=Saira+Semi+Condensed:wght@100;200;300;400;500;600;700;800;900&family=Staatliches&family=Unbounded:wght@200..900&display=swap"
+        rel="stylesheet">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Acme&family=Atkinson+Hyperlegible+Next:ital,wght@0,200..800;1,200..800&family=Audiowide&family=Bricolage+Grotesque:opsz,wght@12..96,200..800&family=Bungee&family=Changa+One:ital@0;1&family=Chivo:ital,wght@0,100..900;1,100..900&family=Geologica:wght,CRSV@100..900,0&family=IBM+Plex+Mono:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;1,100;1,200;1,300;1,400;1,500;1,600;1,700&family=League+Gothic&family=Oswald:wght@200..700&family=Pacifico&family=Passion+One:wght@400;700;900&family=Playball&family=Protest+Revolution&family=Righteous&family=Saira+Semi+Condensed:wght@100;200;300;400;500;600;700;800;900&family=Staatliches&family=Unbounded:wght@200..900&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+
+    <nav>
+        <section class="nav-section">
+            <div class="nav-container">
+                <div class="nav-main">
+                    <div class="hamburger" id="hamburgerBtn">
+                        <i class="fa-solid fa-bars"></i>
+                    </div>
+                    <div class="close-menu" id="closeMenu">
+                        <i class="fa-solid fa-xmark"></i>
+                    </div>
+                    <a class="nav-img-a nav-img1" href="index.html">
+                    <div class="nav-img">
+                        <img src="images/nav1.png" alt="">
+                    </div>
+                    </a>
+                    <a class="nav-img-a nav-img2" href="index.html">
+                    <div class="nav-img">
+                        <img src="images/nav.png" alt="">
+                    </div>
+                    </a>
+                    <div class="nav-right">
+                        <ul class="nav-links">
+                            <li><a href="edition.html">RL Editions</a></li>
+                            <li><a href="template.html">SHOP</a></li>
+                        </ul>
+                        <a class="contact-btn" href="#"><button class="cn-btn">CONTACT US</button></a>
+                        <div class="nav-cart"><img src="images/Union.png" alt=""></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </nav>
+    <div class="mbl-nav">
+        <div class="shop-box">
+            <a class="shop-btn" href="edition.html">RL Editions</a>
+        </div>
+        <div class="shop-box">
+            <a class="shop-btn" href="template.html">SHOP</a>
+        </div>
+        <div class="shop-box">
+            <a class="mbl-cn-btn" href="#">CONTACT US</a>
+        </div>
+    </div>
+
+    <section class="hero-section">
+        <div class="hero-top">
+            <div class="hero-top-head">
+                <a class="hero-link" href="#who">WHO WE ARE</a>
+                <a class="hero-link" href="#what">WHAT WE DO</a>
+                <a class="hero-link" href="#how">HOW IT WORKS</a>
+                <a class="hero-link" href="#visit">VISIT US</a>
+                <a class="hero-link" href="#rl">RL EDITIONS</a>
+            </div>
+        </div>
+        <div class="hero-container">
+            <div class="hero-main">
+                <div class="hero-boxes">
+                    <div class="hero-left">
+                        <h1 class="hero-title">Merch Made Simple</h1>
+                        <p class="hero-subtitle">Rec League is a full-service custom merchandise partner. We handle
+                            everything from <span>concept and design</span> to <span>production and fulfillment,</span>
+                            delivering premium apparel
+                            and accessories without compromising quality.</p>
+                    </div>
+                    <div class="hero-right">
+                        <div class="img-box">
+                            <div class="img-track">
+
+                                <div class="track-img">
+                                    <img src="images/hero1 (1).jpg">
+                                </div>
+                                <div class="track-img track-img2">
+                                    <img src="images/hero2.jpg">
+                                    <div class="paper-img">
+                                        <img src="images/paper.png" alt="">
+                                        <p>NO DISPOSABLE SWAG</p>
+                                    </div>
+                                </div>
+                                <div class="track-img">
+                                    <img src="images/hero3.png">
+                                </div>
+
+                                <!-- repeat for loop -->
+                                <div class="track-img">
+                                    <img src="images/hero1 (1).jpg">
+                                </div>
+                                <div class="track-img track-img2">
+                                    <img src="images/hero2.jpg">
+                                    <div class="paper-img">
+                                        <img src="images/paper.png" alt="">
+                                        <p>NO DISPOSABLE SWAG</p>
+                                    </div>
+                                </div>
+                                <div class="track-img">
+                                    <img src="images/hero3.png">
+                                </div>
+
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="client-section">
+        <div class="client-container">
+            <h5 class="client-title">OUR CLIENTS</h5>
+
+            <div class="client-boxes">
+                <div class="client-icons">
+                    <div class="client-img">
+                        <img src="images/client1.png" alt="">
+                    </div>
+                    <div class="client-img">
+                        <img src="images/client2.png" alt="">
+                    </div>
+                    <div class="client-img">
+                        <img src="images/client3.png" alt="">
+                    </div>
+                    <div class="client-img">
+                        <img src="images/client4.png" alt="">
+                    </div>
+                    <div class="client-img">
+                        <img src="images/client5.png" alt="">
+                    </div>
+                    <div class="client-img">
+                        <img src="images/client6.png" alt="">
+                    </div>
+
+
+                    <div class="client-img">
+                        <img src="images/client1.png" alt="">
+                    </div>
+                    <div class="client-img">
+                        <img src="images/client2.png" alt="">
+                    </div>
+                    <div class="client-img">
+                        <img src="images/client3.png" alt="">
+                    </div>
+                    <div class="client-img">
+                        <img src="images/client4.png" alt="">
+                    </div>
+                    <div class="client-img">
+                        <img src="images/client5.png" alt="">
+                    </div>
+                    <div class="client-img">
+                        <img src="images/client6.png" alt="">
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </section>
+
+
+    <section class="who-section" id="who">
+        <div class="who-container">
+            <div class="who-main">
+                <div class="who-top">
+                    <div class="who-head">
+                        <p>WHO WE ARE</p>
+                    </div>
+                    <div class="who-eye"></div>
+                </div>
+                <h2 class="who-title">Rec League elevates your brand.</h2>
+                <p class="who-subtitle">We partner with organizations that care about brand, experience, and quality —
+                    not lowest-price swag.</p>
+
+                <div class="lines-section">
+                    <div class="section">
+                        <div class="left">
+                            <div class="item active">
+                                <p>Premium and custom products <br>— not promotional basics</p>
+                                <div class="line"></div>
+                            </div>
+
+                            <div class="item">
+                                <p>Modern fits and elevated silhouettes</p>
+                                <div class="line"></div>
+                            </div>
+
+                            <div class="item">
+                                <p>Thoughtful, custom design</p>
+                                <div class="line"></div>
+                            </div>
+
+                            <div class="item">
+                                <p>Flexible minimums to support testing <br>and scale</p>
+                                <div class="line"></div>
+                            </div>
+
+                            <div class="item">
+                                <p>White-glove execution from start <br>to finish</p>
+                                <div class="line"></div>
+                            </div>
+                        </div>
+
+                        <div class="right">
+                            <img class="rimg active" src="images/line1.jpg">
+                            <img class="rimg" src="images/line2.jpg">
+                            <img class="rimg" src="images/line3.jpg">
+                            <img class="rimg" src="images/line4.jpg">
+                            <img class="rimg" src="images/line5.jpg">
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="story-section">
+        <div class="story-container">
+            <div class="story-main">
+                <div class="story-left">
+                    <h3 class="story-title">OUR STORY</h3>
+                    <img src="images/Vector.png" alt="">
+                </div>
+                <div class="story-right">
+                    <p>Rec League was built to raise the bar on corporate merch and fanwear.</p>
+                    <p>Why settle for generic logo tees when you can create merch people actually want to wear?</p>
+                    <p>We design with the care of a premium apparel retailer because your merch should be as cool as you
+                        are.</p>
+                    <p class="story-bold">You have a story worth wearing. We help you tell it.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="what-section" id="what">
+        <div class="what-container">
+            <div class="what-main">
+                <div class="what-top">
+                    <div class="what-head">
+                        <p>WHAT WE DO</p>
+                    </div>
+                    <div class="what-eye"></div>
+                </div>
+                <h2 class="what-title">Custom & Corporate Merchandise</h2>
+                <div class="custom-section">
+                    <div class="custom-left">
+                        <h5 class="custom-title">Retail-quality merch built around your brand’s story</h5>
+                        <p class="custom-p1">From retail launches to VIP kits to scaled merch programs, Rec League
+                            delivers retail-level
+                            quality at scale.</p>
+                        <p class="custom-p1">Just pieces that earn a spot in the regular rotation.</p>
+                        <p class="custom-p2">We partner with companies, events, and organizations to create branded
+                            apparel and merchandise that elevates their brand — not dilutes it.</p>
+                        <p class="custom-p2">From onboarding kits and uniforms to event swag and client gifts, we handle
+                            everything from design through fulfillment.</p>
+                    </div>
+                    <div class="custom-right">
+                        <img class="custom-img" src="images/custom.jpg" alt="">
+                        <img class="custom-bg" src="images/Mask group.png" alt="">
+                    </div>
+                    <div class="mobile-custom">
+                        <h5>Pieces your team is proud to wear from 9–5 and long after.</h5>
+                        <p>From retail launches to VIP kits to scaled merch programs, Rec League delivers retail-level
+                            quality at scale.</p>
+                        <p>No cheap, forgettable swag. Just pieces that earn a spot in the regular rotation.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="vendor-section">
+        <div class="vendor-container">
+            <div class="vendor-main">
+                <div class="vendor-top">
+                    <h3>Most vendors start with a catalogue. <span> We start with your vision.</span></h3>
+                    <p>We design and build product — we don’t broker it.</p>
+                </div>
+                <div class="vendor-boxes">
+                    <div class="vendor-box">
+                        <div class="vendor-img">
+                            <img src="images/vendor1.png" alt="">
+                        </div>
+                        <div class="vendor-line"></div>
+                        <h5 class="vendor-text">Curated blanks and materials we stand behind</h5>
+                    </div>
+                    <div class="vendor-box">
+                        <div class="vendor-img">
+                            <img src="images/vendor2.png" alt="">
+                        </div>
+                        <div class="vendor-line"></div>
+                        <h5 class="vendor-text">Custom product development when off-the-shelf won’t cut it</h5>
+                    </div>
+                    <div class="vendor-box">
+                        <div class="vendor-img">
+                            <img src="images/vendor3.png" alt="">
+                        </div>
+                        <div class="vendor-line"></div>
+                        <h5 class="vendor-text">Design decisions driven by fit, feel, and wearability</h5>
+                    </div>
+                    <div class="vendor-box">
+                        <div class="vendor-img">
+                            <img src="images/vendor4.png" alt="">
+                        </div>
+                        <div class="vendor-line"></div>
+                        <h5 class="vendor-text">Long-term quality over short-term convenience</h5>
+                    </div>
+                </div>
+
+                <div class="vendor-result">
+                    <h5>The result? <span>Merch people <i>actually</i> wear.</span></h5>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="expertise-section">
+        <div class="expertise-container">
+            <div class="expertise-main">
+                <h2 class="expertise-title">Our expertise</h2>
+                <div class="expertise-boxes">
+                    <div class="expertise-box ex-box1">
+                        <h5>Big Law & <br>Consulting Recruiting</h5>
+                        <div class="ex-arrow">></div>
+                    </div>
+                    <div class="expertise-box ex-box1">
+                        <h5>High SchoolS</h5>
+                        <div class="ex-arrow">></div>
+                    </div>
+                    <div class="expertise-box ex-box2">
+                        <h5>Mid-to-Large Companies <br>(100+ Employees)</h5>
+                        <div class="ex-arrow">></div>
+                    </div>
+                    <div class="expertise-box ex-box2">
+                        <h5>Events & Conferences</h5>
+                        <div class="ex-arrow">></div>
+                    </div>
+                    <div class="expertise-box ex-box3">
+                        <h5>Golf Pro Shops</h5>
+                        <div class="ex-arrow">></div>
+                    </div>
+                    <div class="expertise-box ex-box3">
+                        <h5>On-Mountain Resorts <br>& Ski Shops</h5>
+                        <div class="ex-arrow">></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="work-section" id="how">
+        <div class="work-container">
+            <div class="work-main">
+
+                <section class="process-section">
+                    <div class="work-top">
+                        <div class="work-head">
+                            <p>HOW IT WORKS</p>
+                        </div>
+                        <div class="work-eye"></div>
+                    </div>
+                    <div class="process-wrapper">
+
+                        <!-- LEFT SIDE -->
+                        <div class="process-left">
+                            <h2 class="process-heading">OUR PROCESS</h2>
+
+                            <div class="process-content">
+                                <h3 class="process-title">3. Sampling</h3>
+                                <div class="process-line"></div>
+                                <p class="process-desc">
+                                    When samples are required, we iterate with you and our manufacturing partners to
+                                    refine every detail. We don’t cut corners — confidence and quality matter.
+                                </p>
+
+                                <!-- dots -->
+                                <div class="process-dots">
+                                    <span class="process-dot active"></span>
+                                    <span class="process-dot"></span>
+                                    <span class="process-dot"></span>
+                                    <span class="process-dot"></span>
+                                </div>
+                            </div>
+
+                        </div>
+
+                        <!-- RIGHT SIDE -->
+                        <div class="process-right">
+                            <img src="images/process1.jpg" class="process-img active">
+                            <img src="images/line2.jpg" class="process-img">
+                            <img src="images/line3.jpg" class="process-img">
+                            <img src="images/line4.jpg" class="process-img">
+                        </div>
+
+                    </div>
+
+                </section>
+            </div>
+        </div>
+
+    </section>
+
+
+    <section class="model-section">
+        <div class="model-container">
+            <div class="model-main">
+                <div class="model-boxes">
+                    <div class="model-box">
+                        <div class="model-img">
+                            <img src="images/model1.png" alt="">
+                        </div>
+                        <h5 class="model-text">Production Model</h5>
+                        <div class="model-line"></div>
+                        <p class="model-para">White-glove, end-to-end production—from design to fulfillment. One
+                            partner. One process.</p>
+                    </div>
+                    <div class="model-box">
+                        <div class="model-img">
+                            <img src="images/model2.png" alt="">
+                        </div>
+                        <h5 class="model-text">Minimums</h5>
+                        <div class="model-line"></div>
+                        <p class="model-para">Our minimum order quantities (MOQ) are low and can be flexible to your
+                            needs.</p>
+                    </div>
+                    <div class="model-box">
+                        <div class="model-img">
+                            <img src="images/model3.png" alt="">
+                        </div>
+                        <h5 class="model-text">Timelines</h5>
+                        <div class="model-line"></div>
+                        <p class="model-para">Typical turnaround is <span>6–8 weeks from approval to delivery</span>,
+                            depending on customization, sampling requirements, and client responsiveness.</p>
+                    </div>
+                    <div class="model-box">
+                        <div class="model-img">
+                            <img src="images/model4.png" alt="">
+                        </div>
+                        <h5 class="model-text">Design Is Included</h5>
+                        <div class="model-line"></div>
+                        <p class="model-para">Design is always included as part of our white-glove service — no separate
+                            fees.</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section class="visit-section" id="visit">
+        <div class="visit-container">
+            <div class="visit-main">
+                <div class="visit-top">
+                    <div class="visit-head">
+                        <p>VISIT US</p>
+                    </div>
+                    <div class="visit-eye"></div>
+                </div>
+                <div class="visit-boxes">
+                    <div class="visit-left">
+                        <h2 class="visit-title">VISIT OUR SHOWROOM</h2>
+                        <div class="visit-p">Rec League operates a year-round showroom, available by appointment, for
+                            brands and partners exploring custom merchandise.</div>
+                        <div class="visit-p visit-p1">At select moments throughout the year — including college football
+                            season — the space activates for <span>RL Editions</span> drops and collaborative releases.
+                        </div>
+                        <div class="visit-p visit-p1">Visit to see the product, feel the materials, and experience the
+                            difference firsthand.</div>
+                    </div>
+                    <div class="visit-right">
+                        <div class="visit-img1">
+                            <img src="images/visit1.png" alt="">
+                        </div>
+                        <div class="visit-img2">
+                            <img src="images/visit2.jpg" alt="">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="video-section">
+        <div class="video-container">
+            <div class="video-main">
+                <div class="video-top">
+                    <h2 class="video-title">MERCH <span class="video-s1">WORTH</span></h2>
+                    <h2 class="video-title video-title2">WEARING <span class="video-s2">OUT</span></h2>
+                </div>
+                <div class="video-box">
+                    <img src="images/video.gif" alt="">
+                </div>
+                <h4 class="video-para">Built with intention. Released with purpose.</h4>
+                <div class="video-links">
+                    <a class="video-link" href="#">
+                        <div class="video-link-text">START A CUSTOM PROJECT<span>&rarr;</span></div>
+                    </a>
+                    <a class="video-link" href="#">
+                        <div class="video-link-text">Shop RL Editions<span>&rarr;</span></div>
+                    </a>
+                    <a class="video-link" href="#">
+                        <div class="video-link-text">VISIT THE SHOWROOM<span>&rarr;</span></div>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="rl-section" id="rl">
+        <div class="rl-container">
+            <div class="rl-main">
+                <div class="rl-top">
+                    <div class="rl-head">
+                        <p>RL EDITIONS</p>
+                    </div>
+                    <div class="rl-eye"></div>
+                </div>
+                <div class="rl-boxes">
+                    <div class="rl-left">
+                        <div class="rl-img">
+                            <img src="images/Rl_Home_Rl-Editions_485x450.png" alt="">
+                        </div>
+                        <a class="rl-link rl-link2" href="#">
+                            <div class="rl-link-text">LEARN MORE about RL EDITIONS<span>&rarr;</span></div>
+                        </a>
+                    </div>
+                    <div class="rl-right">
+                        <h2 class="rl-title">Limited releases by Rec League.</h2>
+                        <p class="rl-subtitle"><b>RL Editions</b> is our creative output — a rotating series of limited
+                            collegiate releases, brand
+                            collaborations, and seasonal drops produced in limited runs.
+                            <span>
+                                Editions exists to push ideas forward, explore new design directions, and build product
+                                the
+                                same way we do for our clients: intentionally, thoughtfully, and at retail-level
+                                quality.
+                            </span>
+                        </p>
+                        <a class="rl-link rl-link1" href="#">
+                            <div class="rl-link-text">LEARN MORE about RL EDITIONS<span>&rarr;</span></div>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-section">
+            <div class="footer-container">
+                <div class="footer-main">
+                    <div class="ft-image">
+                        <div class="ft-img">
+                        <img src="images/nav.png" alt="">
+                        </div>
+                    </div>
+                    <div class="ft-links">
+                        <div class="ft-link-head">SHOP</div>
+                        <div class="footer-links">
+                            <a class="ft-link" href="#">Shop All</a>
+                        </div>
+                    </div>
+                    <div class="ft-links">
+                        <div class="ft-link-head">SUPPORT</div>
+                        <div class="footer-links">
+                            <a class="ft-link" href="#">Track My Order</a>
+                            <a class="ft-link" href="#">Returns & Refunds</a>
+                            <a class="ft-link" href="#">Sizing Guides</a>
+                            <a class="ft-link" href="#">FAQ</a>
+                        </div>
+                    </div>
+                    <div class="ft-links">
+                        <div class="ft-link-head">CONTACT</div>
+                        <div class="footer-links">
+                            <a class="ft-link" href="#">(123) 456-7890</a>
+                            <a class="ft-link ft-mail" href="#">info@recleague.co</a>
+                        </div>
+                    </div>
+                    <div class="ft-links">
+                        <div class="ft-link-head">VISIT US</div>
+                        <div class="footer-links">
+                            <p>1555 N Canyon Rd #141 
+                                <br>Provo, UT 84604
+                            </p>
+                        </div>
+                        <div class="ft-icons ft-icons2">
+                            <div class="ft-icon">
+                                <img src="images/insta.png" alt="">
+                            </div>
+                            <div class="ft-icon">
+                                <img src="images/x.png" alt="">
+                            </div>
+                        </div>
+                    </div>
+                    <div class="ft-links join-box">
+                        <h5 class="join-head">Join the league</h5>
+                        <p class="join-para">Sign up for first dibs on new products and deals.</p>
+                        <div class="email-box">
+                            <input type="email" placeholder="Email address">
+                            <button>SUBMIT</button>
+                        </div>
+                        <div class="ft-icons ft-icons1">
+                            <div class="ft-icon">
+                                <img src="images/insta.png" alt="">
+                            </div>
+                            <div class="ft-icon">
+                                <img src="images/x.png" alt="">
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+
+                <div class="ft-btm">
+                    <p class="copyright">Copyright © 2026 All Rights Reserved</p>
+                    <div class="ft-btm-links">
+                        <a href="#">Privacy Policy</a>
+                        <a href="#">Terms & Conditions</a>
+                    </div>
+                    <p class="studio">Website by Breakout Studio</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        let image = document.querySelectorAll(".process-img");
+        let dots = document.querySelectorAll(".process-dot");
+
+        window.addEventListener("scroll", () => {
+
+            let section = document.querySelector(".work-main");
+            let rect = section.getBoundingClientRect();
+
+            if (rect.top > 0) return;
+            if (rect.bottom < window.innerHeight) return;
+
+            let scrollPercent = Math.abs(rect.top) / (section.offsetHeight - window.innerHeight);
+
+            let index = Math.floor(scrollPercent * image.length);
+
+            if (index >= image.length) index = image.length - 1;
+
+            // ❌ text wala code hata diya
+
+            // images change
+            image.forEach(i => i.classList.remove("active"));
+            image[index].classList.add("active");
+
+            // dots active
+            dots.forEach(d => d.classList.remove("active"));
+            dots[index].classList.add("active");
+
+        });
+    </script>
+
+    <script>
+        let boxes = document.querySelectorAll(".expertise-box");
+
+        boxes.forEach(box => {
+            box.addEventListener("click", () => {
+                boxes.forEach(b => b.classList.remove("active"));
+                box.classList.add("active");
+            });
+        });
+    </script>
+    <script>
+        let items = document.querySelectorAll(".item");
+        let images = document.querySelectorAll(".rimg");
+
+        let index = 1;
+
+        function change() {
+
+            items.forEach(i => i.classList.remove("active"));
+            images.forEach(i => i.classList.remove("active"));
+
+            items[index].classList.add("active");
+            images[index].classList.add("active");
+
+            index++;
+
+            if (index >= items.length) {
+                index = 0;
+            }
+
+        }
+
+        setInterval(change, 3300);
+    </script>
+
+    <!-- hero-links -->
+    <script>
+        const heroLinks = document.querySelectorAll(".hero-top-head a");
+
+        heroLinks.forEach(link => {
+
+            link.addEventListener("click", () => {
+
+                // sab se active remove
+                heroLinks.forEach(l => l.classList.remove("active"));
+
+                // jis par click hua usay active karo
+                link.classList.add("active");
+
+            });
+
+        });
+    </script>
+
+    <!-- nav js -->
+    <script>
+        const hamburger = document.getElementById("hamburgerBtn");
+        const closeMenu = document.getElementById("closeMenu");
+        const mobileNav = document.querySelector(".mbl-nav");
+        const navMain = document.querySelector(".nav-main");
+
+        hamburger.addEventListener("click", () => {
+            mobileNav.classList.add("active");
+            navMain.classList.add("menu-open");
+        });
+
+        closeMenu.addEventListener("click", () => {
+            mobileNav.classList.remove("active");
+            navMain.classList.remove("menu-open");
+        });
+    </script>
+
+</body>
+
+</html>
